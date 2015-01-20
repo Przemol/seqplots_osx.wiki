@@ -18,6 +18,7 @@ hdiutil create -srcfolder $TARGET/output -volname "SeqPlots" -fs HFS+ \
 Updating R modules:
 
 ```{.sh}
+cd seqplots_osx.app/Contents/Resources/
 export RHOME=$(pwd)/Rbin/Resources
 export R_HOME_DIR=$(pwd)/Rbin/Resources
 $RHOME/bin/R
