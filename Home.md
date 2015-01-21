@@ -8,7 +8,7 @@ rm -Rf $TARGET/output
 mkdir $TARGET/output
 ln -s /Applications $TARGET/output/Applications
 
-git clone --depth 1 https://github.com/Przemol/seqplots.git $TARGET/output/SeqPlots.app
+git clone --depth 1 https://github.com/Przemol/seqplots_osx.git $TARGET/output/SeqPlots.app
 
 VERSION=$(cat $TARGET/output/SeqPlots.app/Contents/Resources/Rbin/Resources/library/seqplots/DESCRIPTION | grep Version | sed -e 's/Version: //g')
 rm -Rf $TARGET/SeqPlots_$VERSION.dmg
